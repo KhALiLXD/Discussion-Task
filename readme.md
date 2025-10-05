@@ -18,7 +18,6 @@ project/
 │   └── company_c_solution.py        # API Gateway (Multiplexing)
 │
 ├── performance_calculations.md              # Detailed performance breakdown
-├── performance_calculations_simplified.md   # Simplified summary version
 └── README.md                                # This file
 ```
 
